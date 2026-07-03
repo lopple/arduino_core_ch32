@@ -23,9 +23,9 @@ compiler.path={runtime.tools.riscv-none-embed-gcc.path}/bin/
 
 compiler.S.cmd=riscv-none-embed-gcc
 compiler.c.cmd=riscv-none-embed-gcc
-compiler.cpp.cmd=riscv-none-embed-g++
+compiler.cpp.cmd=riscv-none-embed-gcc
 compiler.ar.cmd=riscv-none-embed-ar
-compiler.c.elf.cmd=riscv-none-embed-g++
+compiler.c.elf.cmd=riscv-none-embed-gcc
 compiler.objcopy.cmd=riscv-none-embed-objcopy
 compiler.elf2hex.cmd=riscv-none-embed-objcopy
 compiler.objdump.cmd=riscv-none-embed-objdump
