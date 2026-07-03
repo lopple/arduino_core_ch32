@@ -44,7 +44,7 @@ CH32V00x_EVT.menu.pnum.CH32V003F4.build.march=rv32ecxw
 CH32V00x_EVT.menu.pnum.CH32V003F4.build.mabi=ilp32e
 CH32V00x_EVT.menu.pnum.CH32V003F4.build.math_lib_gcc=-lm
 CH32V00x_EVT.menu.pnum.CH32V003F4.build.IQ_math_RV32=
-CH32V00x_EVT.menu.pnum.CH32V003F4.build.ch_extra_lib=-lprintf
+CH32V00x_EVT.menu.pnum.CH32V003F4.build.ch_extra_lib=
 
 
 # Upload menu
@@ -152,7 +152,7 @@ CH32VM00X_EVT.menu.pnum.CH32V006K8.build.march=rv32ecxw
 CH32VM00X_EVT.menu.pnum.CH32V006K8.build.mabi=ilp32e
 CH32VM00X_EVT.menu.pnum.CH32V006K8.build.math_lib_gcc=-lm
 CH32VM00X_EVT.menu.pnum.CH32V006K8.build.IQ_math_RV32=
-CH32VM00X_EVT.menu.pnum.CH32V006K8.build.ch_extra_lib=-lprintf
+CH32VM00X_EVT.menu.pnum.CH32V006K8.build.ch_extra_lib=
 
 
 # Upload menu
@@ -256,7 +256,7 @@ CH32X035_EVT.menu.pnum.CH32X035G8U.build.march=rv32imacxw
 CH32X035_EVT.menu.pnum.CH32X035G8U.build.mabi=ilp32
 CH32X035_EVT.menu.pnum.CH32X035G8U.build.math_lib_gcc=-lm
 CH32X035_EVT.menu.pnum.CH32X035G8U.build.IQ_math_RV32=
-CH32X035_EVT.menu.pnum.CH32X035G8U.build.ch_extra_lib=-lprintf
+CH32X035_EVT.menu.pnum.CH32X035G8U.build.ch_extra_lib=
 
 
 # Upload menu
@@ -358,7 +358,7 @@ CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.march=rv32imac
 CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.mabi=ilp32
 CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.math_lib_gcc=-lm
 CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.IQ_math_RV32=
-CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.ch_extra_lib=-lprintf
+CH32V10x_EVT.menu.pnum.CH32V103R8T6.build.ch_extra_lib=
 
 
 # Upload menu
@@ -466,7 +466,7 @@ CH32V20x_EVT.menu.pnum.CH32V203RB.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203RB.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203RB.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203RB.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203RB.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203RB.build.ch_extra_lib=
 
 #CH32V203G8 EVT Board
 CH32V20x_EVT.menu.pnum.CH32V203G8=CH32V203G8 EVT
@@ -482,7 +482,7 @@ CH32V20x_EVT.menu.pnum.CH32V203G8.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203G8.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203G8.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203G8.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203G8.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203G8.build.ch_extra_lib=
 
 #CH32V203G6 EVT Board
 CH32V20x_EVT.menu.pnum.CH32V203G6=CH32V203G6 EVT
@@ -498,7 +498,7 @@ CH32V20x_EVT.menu.pnum.CH32V203G6.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203G6.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203G6.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203G6.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203G6.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203G6.build.ch_extra_lib=
 
 #CH32V203C8 Board
 CH32V20x_EVT.menu.pnum.CH32V203C8=CH32V203C8
@@ -514,7 +514,7 @@ CH32V20x_EVT.menu.pnum.CH32V203C8.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203C8.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203C8.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203C8.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203C8.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203C8.build.ch_extra_lib=
 
 #CH32V203C6 Board
 CH32V20x_EVT.menu.pnum.CH32V203C6=CH32V203C6
@@ -530,7 +530,7 @@ CH32V20x_EVT.menu.pnum.CH32V203C6.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203C6.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203C6.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203C6.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203C6.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203C6.build.ch_extra_lib=
 
 #Adafruit QTPy CH32V203G6 Board
 CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY=Adafruit QTPy CH32V203G6
@@ -546,7 +546,7 @@ CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.march=rv32imacxw
 CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.mabi=ilp32
 CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.math_lib_gcc=-lm
 CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.IQ_math_RV32=
-CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.ch_extra_lib=-lprintf
+CH32V20x_EVT.menu.pnum.CH32V203G6_ADAFRUIT_QTPY.build.ch_extra_lib=
 
 
 # USB support
@@ -674,7 +674,7 @@ CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.march=rv32imafcxw
 CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.mabi=ilp32f
 CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.math_lib_gcc=-lm
 CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.IQ_math_RV32=
-CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.ch_extra_lib=-lprintfloat
+CH32V30x_EVT.menu.pnum.CH32V307VCT6.build.ch_extra_lib=
 
 
 # USB support
@@ -802,7 +802,7 @@ CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.march=rv32imacxw
 CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.mabi=ilp32
 CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.math_lib_gcc=-lm
 CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.IQ_math_RV32=
-CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.ch_extra_lib=-lprintf
+CH32L10x_EVT.menu.pnum.CH32L103C8T6.build.ch_extra_lib=
 
 
 # Upload menu
