@@ -1,4 +1,6 @@
-
 #pragma once
 
-#include VARIANT_H
+#define VARIANT_H_STRINGIFY_(x) #x
+#define VARIANT_H_STRINGIFY(x) VARIANT_H_STRINGIFY_(x)
+
+#include VARIANT_H_STRINGIFY(VARIANT_H)

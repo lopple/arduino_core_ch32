@@ -109,8 +109,8 @@ pluggable_discovery.hid-monitor.pattern.windows="{runtime.tools.arduino-hid-moni
 pluggable_monitor.pattern.hid-monitor="{runtime.tools.arduino-hid-monitor.path}/bin/hid-monitor"
 pluggable_monitor.pattern.hid-monitor.windows="{runtime.tools.arduino-hid-monitor.path}/bin/hid-monitor.exe"
 # Build information's     
-#####################-D{build.board} -DARDUINO_ARCH_{build.arch} -DBOARD_NAME="{build.board}" -DVARIANT_H=\"{build.variant_h}\"
-build.info.flags=-DARDUINO_ARCH_CH32 -D{build.series} -DARDUINO={runtime.ide.version} -D{build.chip} -DVARIANT_H=\"{build.variant_h}\" {build.usb_flags}
+#####################-D{build.board} -DARDUINO_ARCH_{build.arch} -DBOARD_NAME="{build.board}" -DVARIANT_H={build.variant_h}
+build.info.flags=-DARDUINO_ARCH_CH32 -D{build.series} -DARDUINO={runtime.ide.version} -D{build.chip} -DVARIANT_H={build.variant_h} {build.usb_flags}
 
 # Defaults config
 build.xSerial=
